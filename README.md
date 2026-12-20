@@ -17,8 +17,7 @@ Maintainer repository for the public GitHub Organization Profile at [github.com/
 │   ├── README.md              # Live GitHub organization profile README
 │   └── assets/
 │       ├── hero.svg           # Brand banner & group companies
-│       ├── capabilities.svg   # 4x2 service capabilities grid
-│       └── engineering-proof.svg  # Public OSS & delivery proof card
+│       └── capabilities.svg   # 4x2 service capabilities grid
 ├── scripts/
 │   └── check-privacy.mjs      # Zero-dependency validation script
 ├── PRIVACY.md                 # Public allowlist & strict denylist policy
@@ -46,7 +45,6 @@ GitHub and Fastly aggressively cache SVGs referenced by branch name. Always upda
    rsvg-convert -w 1280 -h 640 brand/social-preview.svg -o .preview/nomor-social-preview-1280x640.png
    rsvg-convert -w 1200 profile/assets/hero.svg -o .preview/hero.png
    rsvg-convert -w 1200 profile/assets/capabilities.svg -o .preview/capabilities.png
-   rsvg-convert -w 1200 profile/assets/engineering-proof.svg -o .preview/engineering-proof.png
    ```
 
    > **GitHub Settings uploads:** Upload `.preview/nomor-org-avatar-1024.png` under Organization Settings → Profile picture, and `.preview/nomor-social-preview-1280x640.png` under `.github` Repository Settings → Social preview (GitHub does not expose REST/GraphQL APIs for these two uploads).
