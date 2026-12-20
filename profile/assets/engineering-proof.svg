@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 800 220" role="img" aria-labelledby="title desc">
   <title id="title">Public Engineering and Delivery Proof</title>
-  <desc id="desc">Live verified public engineering proof: 25 merged PRs on T3 Code with 2 open and 121 reported issues, 19,156x peak verified speedup across paired-median benchmarks, 5 upstream open-source repositories with 27 merged and 14 open PRs, and 18 public case studies across Nepal, the US, and Australia.</desc>
+  <desc id="desc">Live verified public engineering proof: 25 merged PRs on T3 Code with 3 open and 121 reported issues, 19,156x peak verified speedup across paired-median benchmarks, 5 upstream open-source repositories with 27 merged and 15 open PRs, and 18 public case studies across Nepal, the US, and Australia.</desc>
   <defs>
     <linearGradient id="proof-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#131313"/>
@@ -12,8 +12,12 @@
 
   <g font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
     <!-- Section header -->
-    <circle cx="25" cy="31" r="3.5" fill="#ff6239"/>
-    <text x="36" y="35" font-size="11" font-weight="700" letter-spacing="1.2" fill="#ff8869">PUBLIC ENGINEERING &amp; DELIVERY PROOF</text>
+    <g transform="translate(26 30.5) scale(0.32) translate(-32.15 -32)" fill="#ff6239">
+      <path d="M43.517 13.081C41.567 17.425 37.237 20.448 32.15 20.448C27.063 20.448 22.761 17.425 20.825 13.081H13.372C15.616 21.351 23.104 27.431 32.15 27.431C41.196 27.431 48.72 21.351 50.976 13.081H43.517Z"/>
+      <path d="M44.586 50.919C44.635 50.335 44.623 49.715 44.623 49.135C44.623 42.204 39.091 36.576 32.15 36.576C25.209 36.576 19.729 42.204 19.729 49.135C19.729 49.715 19.82 50.335 19.921 50.919H12.836C12.761 50.331 12.684 49.711 12.684 49.135C12.684 38.348 21.295 29.593 32.15 29.593C43.005 29.593 51.668 38.348 51.668 49.135C51.668 49.711 51.694 50.331 51.672 50.919H44.586Z"/>
+      <path d="M51.599 50.919C51.645 50.374 51.668 49.822 51.668 49.266C51.668 48.491 51.715 47.64 51.629 46.89H44.51C44.645 47.632 44.623 48.484 44.623 49.266C44.623 49.826 44.586 50.378 44.516 50.919H51.599ZM19.835 50.919C19.765 50.378 19.729 49.826 19.729 49.266C19.729 48.484 19.893 47.632 20.026 46.89H12.908C12.823 47.64 12.684 48.491 12.684 49.266C12.684 49.822 12.707 50.374 12.752 50.919H19.835Z"/>
+    </g>
+    <text x="39" y="35" font-size="11" font-weight="700" letter-spacing="1.2" fill="#ff8869">PUBLIC ENGINEERING &amp; DELIVERY PROOF</text>
     <text x="780" y="35" text-anchor="end" font-size="11" fill="#9b9b9b">Show, don&#39;t claim &#183; Verified live on GitHub &amp; nomor.tech</text>
 
     <!-- Metric 1: T3 Code -->
@@ -23,7 +27,7 @@
       <text x="25" y="22.5" font-size="10" font-weight="700" letter-spacing="0.8" fill="#ff8869">T3 CODE &#183; OSS</text>
       <text x="14" y="57" font-size="33" font-weight="700" fill="#ffffff">25</text>
       <text x="14" y="73" font-size="12" font-weight="600" fill="#e9e9e9">Merged PRs</text>
-      <text x="14" y="86.5" font-size="9.5" fill="#9b9b9b">2 open &#183; 121 issues &#183; 8 releases</text>
+      <text x="14" y="86.5" font-size="9.5" fill="#9b9b9b">3 open &#183; 121 issues &#183; 8 releases</text>
     </g>
 
     <!-- Metric 2: Peak Speedup -->
@@ -43,7 +47,7 @@
       <text x="25" y="22.5" font-size="10" font-weight="700" letter-spacing="0.8" fill="#89c4ff">PUBLIC OSS</text>
       <text x="14" y="57" font-size="33" font-weight="700" fill="#ffffff">5</text>
       <text x="14" y="73" font-size="12" font-weight="600" fill="#e9e9e9">Upstream Repositories</text>
-      <text x="14" y="86.5" font-size="9.5" fill="#9b9b9b">27 merged &#183; 14 open PRs</text>
+      <text x="14" y="86.5" font-size="9.5" fill="#9b9b9b">27 merged &#183; 15 open PRs</text>
     </g>
 
     <!-- Metric 4: Public Case Studies -->

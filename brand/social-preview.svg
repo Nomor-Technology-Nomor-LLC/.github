@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Nomor Technology | Nomor LLC — Simple idea. Serious work.</title>
+  <desc id="desc">GitHub repository social preview for Nomor Technology and Nomor LLC featuring the official Nomor wordmark and coral split-arc emblem.</desc>
+  <defs>
+    <linearGradient id="sp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121212"/>
+      <stop offset="65%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#1d1816"/>
+    </linearGradient>
+    <radialGradient id="sp-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6239" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#ff6239" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ff6239" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#sp-bg)"/>
+  <circle cx="998" cy="320" r="320" fill="url(#sp-glow)"/>
+
+  <!-- Official pure-white NOMOR wordmark with split-arc mark -->
+  <g transform="translate(88 86) scale(1.65)" fill="#ffffff">
+    <path d="M0 0v35h6.565V10.46L22.254 35h7V0h-6.566v23.957L7.434 0zm74.088 0v35h6.565V10.75l10.572 14.316 10.812-14.558V35h6.566V0h-6.228L91.273 14.799 80.604 0z"/>
+    <g transform="translate(51.64 17.5) scale(0.925) translate(-32.15 -32)">
+      <path d="M43.517 13.081C41.567 17.425 37.237 20.448 32.15 20.448C27.063 20.448 22.761 17.425 20.825 13.081H13.372C15.616 21.351 23.104 27.431 32.15 27.431C41.196 27.431 48.72 21.351 50.976 13.081H43.517Z"/>
+      <path d="M44.586 50.919C44.635 50.335 44.623 49.715 44.623 49.135C44.623 42.204 39.091 36.576 32.15 36.576C25.209 36.576 19.729 42.204 19.729 49.135C19.729 49.715 19.82 50.335 19.921 50.919H12.836C12.761 50.331 12.684 49.711 12.684 49.135C12.684 38.348 21.295 29.593 32.15 29.593C43.005 29.593 51.668 38.348 51.668 49.135C51.668 49.711 51.694 50.331 51.672 50.919H44.586Z"/>
+      <path d="M51.599 50.919C51.645 50.374 51.668 49.822 51.668 49.266C51.668 48.491 51.715 47.64 51.629 46.89H44.51C44.645 47.632 44.623 48.484 44.623 49.266C44.623 49.826 44.586 50.378 44.516 50.919H51.599ZM19.835 50.919C19.765 50.378 19.729 49.826 19.729 49.266C19.729 48.484 19.893 47.632 20.026 46.89H12.908C12.823 47.64 12.684 48.491 12.684 49.266C12.684 49.822 12.707 50.374 12.752 50.919H19.835Z"/>
+    </g>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M130.485 0c9.76 0 17.549 7.84 17.549 17.5 0 9.707-7.789 17.5-17.549 17.5s-17.501-7.793-17.501-17.5c0-9.66 7.742-17.5 17.501-17.5m.024 6.32c-6.184 0-11.197 5.005-11.197 11.18s5.013 11.18 11.197 11.18 11.196-5.005 11.196-11.18-5.013-11.18-11.196-11.18M163.711 0c8.303 0 13.179 4.965 13.179 12.244 0 4.242-2.076 8.194-5.938 10.267L178 35h-7.482l-5.648-10.56h-5.889V35h-6.566V0zm-4.73 6.122v12.292h4.151c5.407 0 7.193-2.94 7.193-6.411 0-3.615-2.173-5.881-7.193-5.881z"/>
+  </g>
+
+  <!-- Large iconic coral Nomor split-arc emblem -->
+  <g transform="translate(998 320) scale(7.6) translate(-32.15 -32)" fill="#ff6239">
+    <path d="M43.517 13.081C41.567 17.425 37.237 20.448 32.15 20.448C27.063 20.448 22.761 17.425 20.825 13.081H13.372C15.616 21.351 23.104 27.431 32.15 27.431C41.196 27.431 48.72 21.351 50.976 13.081H43.517Z"/>
+    <path d="M44.586 50.919C44.635 50.335 44.623 49.715 44.623 49.135C44.623 42.204 39.091 36.576 32.15 36.576C25.209 36.576 19.729 42.204 19.729 49.135C19.729 49.715 19.82 50.335 19.921 50.919H12.836C12.761 50.331 12.684 49.711 12.684 49.135C12.684 38.348 21.295 29.593 32.15 29.593C43.005 29.593 51.668 38.348 51.668 49.135C51.668 49.711 51.694 50.331 51.672 50.919H44.586Z"/>
+    <path d="M51.599 50.919C51.645 50.374 51.668 49.822 51.668 49.266C51.668 48.491 51.715 47.64 51.629 46.89H44.51C44.645 47.632 44.623 48.484 44.623 49.266C44.623 49.826 44.586 50.378 44.516 50.919H51.599ZM19.835 50.919C19.765 50.378 19.729 49.826 19.729 49.266C19.729 48.484 19.893 47.632 20.026 46.89H12.908C12.823 47.64 12.684 48.491 12.684 49.266C12.684 49.822 12.707 50.374 12.752 50.919H19.835Z"/>
+  </g>
+
+  <g font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
+    <text x="88" y="285" font-size="68" font-weight="700" letter-spacing="-1.2" fill="#ffffff">Simple idea.</text>
+    <text x="88" y="362" font-size="68" font-weight="700" letter-spacing="-1.2" fill="#ffffff">Serious work.</text>
+    <rect x="88" y="406" width="108" height="8" rx="4" fill="#ff6239"/>
+    <text x="88" y="462" font-size="25" font-weight="500" fill="#cfcfcf">Full-stack web, mobile apps, UI/UX, AI &amp; managed hosting</text>
+    <text x="88" y="540" font-size="22" font-weight="400" fill="#9a9a9a">nomor.tech &#183; Kathmandu, Nepal &amp; Davis, CA</text>
+  </g>
+</svg>
