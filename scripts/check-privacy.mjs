@@ -11,6 +11,7 @@ import path from "node:path";
 const ROOT = process.cwd();
 const PROFILE_README = path.join(ROOT, "profile", "README.md");
 const ASSETS_DIR = path.join(ROOT, "profile", "assets");
+const BRAND_DIR = path.join(ROOT, "brand");
 const SELF_REL = path.posix.join("scripts", "check-privacy.mjs");
 
 const SKIP_DIRS = new Set([".git", ".preview", "node_modules"]);
@@ -232,25 +233,15 @@ function validateXmlWellFormed(rel, content) {
   }
 }
 
-function validateSvgs() {
-  if (!fs.existsSync(ASSETS_DIR)) {
-    fail("profile/assets", null, "Missing profile/assets directory");
-    return [];
-  }
-
-  const svgFiles = fs
-    .readdirSync(ASSETS_DIR)
+function validateSvgDirectory(dir, relPrefix) {
+  const names = fs
+    .readdirSync(dir)
     .filter((f) => f.toLowerCase().endsWith(".svg"))
     .sort();
 
-  if (svgFiles.length === 0) {
-    fail("profile/assets", null, "No SVG assets found in profile/assets");
-    return [];
-  }
-
-  for (const name of svgFiles) {
-    const fullPath = path.join(ASSETS_DIR, name);
-    const rel = path.posix.join("profile", "assets", name);
+  for (const name of names) {
+    const fullPath = path.join(dir, name);
+    const rel = path.posix.join(relPrefix, name);
     const content = fs.readFileSync(fullPath, "utf8");
 
     validateXmlWellFormed(rel, content);
@@ -284,7 +275,25 @@ function validateSvgs() {
     }
   }
 
-  return svgFiles;
+  return names;
+}
+
+function validateSvgs() {
+  if (!fs.existsSync(ASSETS_DIR)) {
+    fail("profile/assets", null, "Missing profile/assets directory");
+    return { profileSvgFiles: [], brandSvgFiles: [] };
+  }
+
+  const profileSvgFiles = validateSvgDirectory(ASSETS_DIR, "profile/assets");
+  if (profileSvgFiles.length === 0) {
+    fail("profile/assets", null, "No SVG assets found in profile/assets");
+  }
+
+  const brandSvgFiles = fs.existsSync(BRAND_DIR)
+    ? validateSvgDirectory(BRAND_DIR, "brand")
+    : [];
+
+  return { profileSvgFiles, brandSvgFiles };
 }
 
 function countTableColumns(line) {
@@ -462,8 +471,8 @@ function validateProfileMarkdown(svgFiles) {
 
 const files = walkFiles(ROOT);
 runPrivacyScan(files);
-const svgFiles = validateSvgs();
-const pinnedCount = validateProfileMarkdown(svgFiles) ?? 0;
+const { profileSvgFiles, brandSvgFiles } = validateSvgs();
+const pinnedCount = validateProfileMarkdown(profileSvgFiles) ?? 0;
 
 if (errors.length > 0) {
   console.error(`\n[FAIL] ${errors.length} validation error(s) found:\n`);
@@ -474,5 +483,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `[PASS] Privacy scan (${files.length} files), SVG XML/safety (${svgFiles.length} SVGs), Markdown accordions/tables, and SHA pinning (${pinnedCount} pinned URLs) all passed.`,
+  `[PASS] Privacy scan (${files.length} files), SVG XML/safety (${profileSvgFiles.length} profile + ${brandSvgFiles.length} brand SVGs), Markdown accordions/tables, and SHA pinning (${pinnedCount} pinned URLs) all passed.`,
 );

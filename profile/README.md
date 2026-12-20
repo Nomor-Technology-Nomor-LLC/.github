@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nomor.tech" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/fdfa0f5ccea97b8306516c1e89b1a15b4cb2f864/profile/assets/hero.svg" alt="Nomor Technology | Nomor LLC — Simple idea. Serious work. Full-stack web, mobile apps, UI/UX, AI systems and managed hosting from Kathmandu, Nepal and Davis, CA." width="100%" />
+    <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/a6d184800e096d952c05b7117f62544f8b136923/profile/assets/hero.svg" alt="Nomor Technology | Nomor LLC — Simple idea. Serious work. Full-stack web, mobile apps, UI/UX, AI systems and managed hosting from Kathmandu, Nepal and Davis, CA." width="100%" />
   </a>
 </p>
 
@@ -21,7 +21,7 @@ You work with **one point of contact** who coordinates engineering (**Nomor Tech
 ## Capabilities
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/fdfa0f5ccea97b8306516c1e89b1a15b4cb2f864/profile/assets/capabilities.svg" alt="Nomor capabilities grid: Full-Stack Web, Mobile Apps, Product UI/UX, E-Commerce, Dashboards and APIs, AI and Performance, Security and Care, and Teams and Hosting." width="100%" />
+  <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/a6d184800e096d952c05b7117f62544f8b136923/profile/assets/capabilities.svg" alt="Nomor capabilities grid: Full-Stack Web, Mobile Apps, Product UI/UX, E-Commerce, Dashboards and APIs, AI and Performance, Security and Care, and Teams and Hosting." width="100%" />
 </p>
 
 <details>
@@ -45,14 +45,14 @@ Service offerings reflect our live public catalog at [nomor.tech/services](https
 ## Open-Source &amp; Engineering Proof
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/fdfa0f5ccea97b8306516c1e89b1a15b4cb2f864/profile/assets/engineering-proof.svg" alt="Public engineering proof: 25 merged PRs on T3 Code with 2 open and 121 reported issues, 19,156x peak verified speedup across paired-median benchmarks, 5 upstream open-source repositories with 27 merged and 14 open PRs, and 18 public case studies." width="100%" />
+  <img src="https://raw.githubusercontent.com/Nomor-Technology-Nomor-LLC/.github/a6d184800e096d952c05b7117f62544f8b136923/profile/assets/engineering-proof.svg" alt="Public engineering proof: 25 merged PRs on T3 Code with 3 open and 121 reported issues, 19,156x peak verified speedup across paired-median benchmarks, 5 upstream open-source repositories with 27 merged and 15 open PRs, and 18 public case studies." width="100%" />
 </p>
 
 We would rather show than claim. Below is a live-verified snapshot of public open-source engineering and performance work contributed by our founder, **Anand Shah** ([@nomobuilds](https://github.com/nomobuilds)), across five upstream repositories (verified via public GitHub API on December 20, 2026).
 
 | Repository | Focus | Merged PRs | Open PRs | Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | AI coding-agent control app (TS / Mobile / Server) | **25** | 2 | 121 issues reported (109 closed) · `v0.1.17` &amp; nightly credits |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | AI coding-agent control app (TS / Mobile / Server) | **25** | 3 | 121 issues reported (109 closed) · `v0.1.17` &amp; nightly credits |
 | [Rajsitaula/akshar](https://github.com/Rajsitaula/akshar) | Offline, privacy-first Nepali keyboard (Kotlin) | **2** | 0 | Next-word ranking speedup &amp; CI benchmark deltas |
 | [flutter/flutter](https://github.com/flutter/flutter) | Flutter cross-platform SDK (Dart) | 0 | **5** | Web input/semantics &amp; `flutter_tools` iOS/PATH fixes |
 | [flutter/website](https://github.com/flutter/website) | Official Flutter documentation site | 0 | **6** | iOS 15, fastlane API key, Fedora setup &amp; docs fixes |

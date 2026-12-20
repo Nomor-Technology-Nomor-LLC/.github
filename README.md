@@ -10,6 +10,9 @@ Maintainer repository for the public GitHub Organization Profile at [github.com/
 .
 ├── .github/workflows/
 │   └── verify-profile.yml     # CI privacy, XML, Markdown & SHA-pinning checks
+├── brand/
+│   ├── nomor-avatar.svg       # Official split-arc mark (1024x1024 org avatar source)
+│   └── social-preview.svg     # 2:1 repository social preview card (1280x640 source)
 ├── profile/
 │   ├── README.md              # Live GitHub organization profile README
 │   └── assets/
@@ -39,10 +42,14 @@ GitHub and Fastly aggressively cache SVGs referenced by branch name. Always upda
 
    ```bash
    mkdir -p .preview
+   rsvg-convert -w 1024 -h 1024 brand/nomor-avatar.svg -o .preview/nomor-org-avatar-1024.png
+   rsvg-convert -w 1280 -h 640 brand/social-preview.svg -o .preview/nomor-social-preview-1280x640.png
    rsvg-convert -w 1200 profile/assets/hero.svg -o .preview/hero.png
    rsvg-convert -w 1200 profile/assets/capabilities.svg -o .preview/capabilities.png
    rsvg-convert -w 1200 profile/assets/engineering-proof.svg -o .preview/engineering-proof.png
    ```
+
+   > **GitHub Settings uploads:** Upload `.preview/nomor-org-avatar-1024.png` under Organization Settings → Profile picture, and `.preview/nomor-social-preview-1280x640.png` under `.github` Repository Settings → Social preview (GitHub does not expose REST/GraphQL APIs for these two uploads).
 
 3. **Commit 1 — commit only the SVG changes and capture the commit SHA:**
 
@@ -84,6 +91,6 @@ node scripts/check-privacy.mjs
 The script verifies:
 
 1. Strict privacy & secret leak scanning across tracked/workspace text files.
-2. XML well-formedness and safety checks for every `profile/assets/*.svg`.
+2. XML well-formedness and safety checks for every SVG in `profile/assets/` and `brand/`.
 3. Balanced `<details>`/`<summary>` tags, required blank lines, and consistent GFM table columns in `profile/README.md`.
 4. Immutable 40-character commit SHA pinning for every SVG referenced in `profile/README.md`, matching exact blob hashes in git history, with no orphaned SVG files.
