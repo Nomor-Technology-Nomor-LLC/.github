@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 800 220" role="img" aria-labelledby="title desc">
+  <title id="title">Nomor Technology | Nomor LLC — Simple idea. Serious work.</title>
+  <desc id="desc">Nomor Technology and Nomor LLC banner. Full-stack web, mobile apps, UI/UX, AI systems, and managed hosting from Kathmandu, Nepal and Davis, California. Group companies: Nomor Technology, Limi Creatives, and ProtozoaHost.</desc>
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="58%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#221917"/>
+    </linearGradient>
+    <radialGradient id="coral-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6239" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#ff6239" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ff6239" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="799" height="219" rx="15.5"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <rect x="0.5" y="0.5" width="799" height="219" rx="15.5" fill="url(#hero-bg)"/>
+    <circle cx="702" cy="88" r="168" fill="url(#coral-glow)"/>
+
+    <!-- Subtle right-side geometric dot lattice -->
+    <g fill="#ff8869" fill-opacity="0.16">
+      <circle cx="628" cy="24" r="1.2"/><circle cx="652" cy="24" r="1.2"/><circle cx="676" cy="24" r="1.2"/><circle cx="700" cy="24" r="1.2"/><circle cx="724" cy="24" r="1.2"/><circle cx="748" cy="24" r="1.2"/><circle cx="772" cy="24" r="1.2"/>
+      <circle cx="628" cy="48" r="1.2"/><circle cx="652" cy="48" r="1.2"/><circle cx="676" cy="48" r="1.2"/><circle cx="700" cy="48" r="1.2"/><circle cx="724" cy="48" r="1.2"/><circle cx="748" cy="48" r="1.2"/><circle cx="772" cy="48" r="1.2"/>
+      <circle cx="628" cy="72" r="1.2"/><circle cx="652" cy="72" r="1.2"/><circle cx="676" cy="72" r="1.2"/><circle cx="700" cy="72" r="1.2"/><circle cx="724" cy="72" r="1.2"/><circle cx="748" cy="72" r="1.2"/><circle cx="772" cy="72" r="1.2"/>
+      <circle cx="628" cy="96" r="1.2"/><circle cx="652" cy="96" r="1.2"/><circle cx="676" cy="96" r="1.2"/><circle cx="700" cy="96" r="1.2"/><circle cx="724" cy="96" r="1.2"/><circle cx="748" cy="96" r="1.2"/><circle cx="772" cy="96" r="1.2"/>
+      <circle cx="628" cy="120" r="1.2"/><circle cx="652" cy="120" r="1.2"/><circle cx="676" cy="120" r="1.2"/><circle cx="700" cy="120" r="1.2"/><circle cx="724" cy="120" r="1.2"/><circle cx="748" cy="120" r="1.2"/><circle cx="772" cy="120" r="1.2"/>
+      <circle cx="628" cy="144" r="1.2"/><circle cx="652" cy="144" r="1.2"/><circle cx="676" cy="144" r="1.2"/><circle cx="700" cy="144" r="1.2"/><circle cx="724" cy="144" r="1.2"/><circle cx="748" cy="144" r="1.2"/><circle cx="772" cy="144" r="1.2"/>
+    </g>
+
+    <!-- Authentic Nomor ArcMark motif -->
+    <g transform="translate(642 26) scale(1.06)">
+      <circle cx="57.5" cy="57.5" r="64" fill="none" stroke="#ff6239" stroke-opacity="0.22" stroke-width="0.9" stroke-dasharray="3 4"/>
+      <path d="M1.59688 70.957C-0.481644 62.3224 -0.531761 53.3237 1.45046 44.6665C3.43269 36.0092 7.39337 27.9289 13.0219 21.0589C18.6505 14.189 25.794 8.71626 33.8921 5.06987C41.9903 1.42348 50.8231 -0.297454 59.6979 0.0420206C68.5726 0.381495 77.2481 2.77215 85.0441 7.02652C92.8401 11.2809 99.5446 17.2833 104.632 24.5632C109.719 31.843 113.051 40.2023 114.366 48.9857C115.681 57.769 114.944 66.7376 112.212 75.1882L57.5 57.5L1.59688 70.957Z" fill="#ff6239"/>
+      <circle cx="57.5" cy="57.5" r="33" fill="#0d0d0d" fill-opacity="0.28"/>
+      <circle cx="57.5" cy="57.5" r="29" fill="#f9f9f9"/>
+      <circle cx="57.5" cy="57.5" r="8" fill="#1a1a1a" fill-opacity="0.1"/>
+      <circle cx="57.5" cy="57.5" r="3.8" fill="#ff6239"/>
+    </g>
+
+    <!-- Authentic Nomor static vector wordmark -->
+    <g transform="translate(32 27) scale(0.628)">
+      <path d="M0 0v35h6.565V10.46L22.254 35h7V0h-6.566v23.957L7.434 0zm74.088 0v35h6.565V10.75l10.572 14.316 10.812-14.558V35h6.566V0h-6.228L91.273 14.799 80.604 0z" fill="#ffffff"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M51.639 0c9.76 0 17.549 7.84 17.549 17.5 0 9.707-7.789 17.5-17.549 17.5S34.138 27.207 34.138 17.5C34.138 7.84 41.88 0 51.639 0m.024 6.32c-6.184 0-11.197 5.005-11.197 11.18s5.013 11.18 11.197 11.18 11.196-5.005 11.196-11.18-5.013-11.18-11.196-11.18" fill="#ff6239"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M130.485 0c9.76 0 17.549 7.84 17.549 17.5 0 9.707-7.789 17.5-17.549 17.5s-17.501-7.793-17.501-17.5c0-9.66 7.742-17.5 17.501-17.5m.024 6.32c-6.184 0-11.197 5.005-11.197 11.18s5.013 11.18 11.197 11.18 11.196-5.005 11.196-11.18-5.013-11.18-11.196-11.18M163.711 0c8.303 0 13.179 4.965 13.179 12.244 0 4.242-2.076 8.194-5.938 10.267L178 35h-7.482l-5.648-10.56h-5.889V35h-6.566V0zm-4.73 6.122v12.292h4.151c5.407 0 7.193-2.94 7.193-6.411 0-3.615-2.173-5.881-7.193-5.881z" fill="#ffffff"/>
+    </g>
+
+    <g font-family="'Helvetica Neue', Arial, Helvetica, sans-serif">
+      <!-- Location & timezone pill -->
+      <rect x="162" y="27" width="268" height="22" rx="11" fill="#232323" stroke="#3a3a3a" stroke-width="1"/>
+      <circle cx="176" cy="38" r="3" fill="#ff6239"/>
+      <text x="186" y="41.5" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#d9d9d9">KATHMANDU, NEPAL &#183; DAVIS, CA &#183; UTC+5:45</text>
+
+      <!-- Headline and value proposition -->
+      <text x="32" y="96" font-size="34" font-weight="700" letter-spacing="-0.6" fill="#ffffff">Simple idea. Serious work.</text>
+      <text x="32" y="122" font-size="13.5" font-weight="500" fill="#d2d2d2">Full-stack web, mobile apps, UI/UX, AI systems &amp; managed hosting.</text>
+      <text x="32" y="141" font-size="11.5" fill="#9c9c9c">Tech should help, not hassle &#8212; engineered in Nepal, partnering across the US, Australia &amp; Nepal.</text>
+
+      <!-- Divider -->
+      <line x1="32" y1="158" x2="768" y2="158" stroke="#2f2f2f" stroke-width="1"/>
+
+      <!-- Bottom group company pills -->
+      <g>
+        <rect x="32" y="170" width="236" height="34" rx="10" fill="#202020" stroke="#333333" stroke-width="1"/>
+        <circle cx="47" cy="187" r="3.5" fill="#ff6239"/>
+        <text x="58" y="191" font-size="11.5" font-weight="700" fill="#ffffff">Nomor Technology</text>
+        <text x="256" y="191" text-anchor="end" font-size="9.8" fill="#a2a2a2">Engineering &amp; AI</text>
+      </g>
+
+      <g>
+        <rect x="282" y="170" width="236" height="34" rx="10" fill="#202020" stroke="#333333" stroke-width="1"/>
+        <circle cx="297" cy="187" r="3.5" fill="#fbbf24"/>
+        <text x="308" y="191" font-size="11.5" font-weight="700" fill="#ffffff">Limi Creatives</text>
+        <text x="506" y="191" text-anchor="end" font-size="9.8" fill="#a2a2a2">Brand, Design &amp; Copy</text>
+      </g>
+
+      <g>
+        <rect x="532" y="170" width="236" height="34" rx="10" fill="#202020" stroke="#333333" stroke-width="1"/>
+        <circle cx="547" cy="187" r="3.5" fill="#89c4ff"/>
+        <text x="558" y="191" font-size="11.5" font-weight="700" fill="#ffffff">ProtozoaHost</text>
+        <text x="756" y="191" text-anchor="end" font-size="9.8" fill="#a2a2a2">Managed Hosting</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="799" height="219" rx="15.5" fill="none" stroke="#333333" stroke-width="1"/>
+</svg>
